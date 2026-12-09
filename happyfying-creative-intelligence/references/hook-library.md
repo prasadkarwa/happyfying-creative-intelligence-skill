@@ -1,0 +1,204 @@
+# Hook library
+
+200 numbered opening-and-follow-through combinations (20 opening patterns × 10 execution angles). Adapt the bracketed fields; discard awkward or unsupported pairings. Do not treat these as proven winners.
+
+- H001: Still doing [task] the hard way? — Follow through: show a real demonstration.
+- H002: Still doing [task] the hard way? — Follow through: explain a verified cost or time requirement.
+- H003: Still doing [task] the hard way? — Follow through: address a specific objection.
+- H004: Still doing [task] the hard way? — Follow through: show a realistic use case.
+- H005: Still doing [task] the hard way? — Follow through: teach one actionable step.
+- H006: Still doing [task] the hard way? — Follow through: compare two fair alternatives.
+- H007: Still doing [task] the hard way? — Follow through: explain a relevant limitation.
+- H008: Still doing [task] the hard way? — Follow through: show evidence with context.
+- H009: Still doing [task] the hard way? — Follow through: use a simple visual metaphor.
+- H010: Still doing [task] the hard way? — Follow through: invite a low-friction next step.
+- H011: What actually happens when you try [task]? — Follow through: show a real demonstration.
+- H012: What actually happens when you try [task]? — Follow through: explain a verified cost or time requirement.
+- H013: What actually happens when you try [task]? — Follow through: address a specific objection.
+- H014: What actually happens when you try [task]? — Follow through: show a realistic use case.
+- H015: What actually happens when you try [task]? — Follow through: teach one actionable step.
+- H016: What actually happens when you try [task]? — Follow through: compare two fair alternatives.
+- H017: What actually happens when you try [task]? — Follow through: explain a relevant limitation.
+- H018: What actually happens when you try [task]? — Follow through: show evidence with context.
+- H019: What actually happens when you try [task]? — Follow through: use a simple visual metaphor.
+- H020: What actually happens when you try [task]? — Follow through: invite a low-friction next step.
+- H021: Before you choose [category], check this: — Follow through: show a real demonstration.
+- H022: Before you choose [category], check this: — Follow through: explain a verified cost or time requirement.
+- H023: Before you choose [category], check this: — Follow through: address a specific objection.
+- H024: Before you choose [category], check this: — Follow through: show a realistic use case.
+- H025: Before you choose [category], check this: — Follow through: teach one actionable step.
+- H026: Before you choose [category], check this: — Follow through: compare two fair alternatives.
+- H027: Before you choose [category], check this: — Follow through: explain a relevant limitation.
+- H028: Before you choose [category], check this: — Follow through: show evidence with context.
+- H029: Before you choose [category], check this: — Follow through: use a simple visual metaphor.
+- H030: Before you choose [category], check this: — Follow through: invite a low-friction next step.
+- H031: Here is a simpler way to approach [task]. — Follow through: show a real demonstration.
+- H032: Here is a simpler way to approach [task]. — Follow through: explain a verified cost or time requirement.
+- H033: Here is a simpler way to approach [task]. — Follow through: address a specific objection.
+- H034: Here is a simpler way to approach [task]. — Follow through: show a realistic use case.
+- H035: Here is a simpler way to approach [task]. — Follow through: teach one actionable step.
+- H036: Here is a simpler way to approach [task]. — Follow through: compare two fair alternatives.
+- H037: Here is a simpler way to approach [task]. — Follow through: explain a relevant limitation.
+- H038: Here is a simpler way to approach [task]. — Follow through: show evidence with context.
+- H039: Here is a simpler way to approach [task]. — Follow through: use a simple visual metaphor.
+- H040: Here is a simpler way to approach [task]. — Follow through: invite a low-friction next step.
+- H041: The overlooked step in [task] is — Follow through: show a real demonstration.
+- H042: The overlooked step in [task] is — Follow through: explain a verified cost or time requirement.
+- H043: The overlooked step in [task] is — Follow through: address a specific objection.
+- H044: The overlooked step in [task] is — Follow through: show a realistic use case.
+- H045: The overlooked step in [task] is — Follow through: teach one actionable step.
+- H046: The overlooked step in [task] is — Follow through: compare two fair alternatives.
+- H047: The overlooked step in [task] is — Follow through: explain a relevant limitation.
+- H048: The overlooked step in [task] is — Follow through: show evidence with context.
+- H049: The overlooked step in [task] is — Follow through: use a simple visual metaphor.
+- H050: The overlooked step in [task] is — Follow through: invite a low-friction next step.
+- H051: Watch what happens when [input] becomes [output]. — Follow through: show a real demonstration.
+- H052: Watch what happens when [input] becomes [output]. — Follow through: explain a verified cost or time requirement.
+- H053: Watch what happens when [input] becomes [output]. — Follow through: address a specific objection.
+- H054: Watch what happens when [input] becomes [output]. — Follow through: show a realistic use case.
+- H055: Watch what happens when [input] becomes [output]. — Follow through: teach one actionable step.
+- H056: Watch what happens when [input] becomes [output]. — Follow through: compare two fair alternatives.
+- H057: Watch what happens when [input] becomes [output]. — Follow through: explain a relevant limitation.
+- H058: Watch what happens when [input] becomes [output]. — Follow through: show evidence with context.
+- H059: Watch what happens when [input] becomes [output]. — Follow through: use a simple visual metaphor.
+- H060: Watch what happens when [input] becomes [output]. — Follow through: invite a low-friction next step.
+- H061: If [constraint] matters to you, consider this. — Follow through: show a real demonstration.
+- H062: If [constraint] matters to you, consider this. — Follow through: explain a verified cost or time requirement.
+- H063: If [constraint] matters to you, consider this. — Follow through: address a specific objection.
+- H064: If [constraint] matters to you, consider this. — Follow through: show a realistic use case.
+- H065: If [constraint] matters to you, consider this. — Follow through: teach one actionable step.
+- H066: If [constraint] matters to you, consider this. — Follow through: compare two fair alternatives.
+- H067: If [constraint] matters to you, consider this. — Follow through: explain a relevant limitation.
+- H068: If [constraint] matters to you, consider this. — Follow through: show evidence with context.
+- H069: If [constraint] matters to you, consider this. — Follow through: use a simple visual metaphor.
+- H070: If [constraint] matters to you, consider this. — Follow through: invite a low-friction next step.
+- H071: What does [offer] actually include? — Follow through: show a real demonstration.
+- H072: What does [offer] actually include? — Follow through: explain a verified cost or time requirement.
+- H073: What does [offer] actually include? — Follow through: address a specific objection.
+- H074: What does [offer] actually include? — Follow through: show a realistic use case.
+- H075: What does [offer] actually include? — Follow through: teach one actionable step.
+- H076: What does [offer] actually include? — Follow through: compare two fair alternatives.
+- H077: What does [offer] actually include? — Follow through: explain a relevant limitation.
+- H078: What does [offer] actually include? — Follow through: show evidence with context.
+- H079: What does [offer] actually include? — Follow through: use a simple visual metaphor.
+- H080: What does [offer] actually include? — Follow through: invite a low-friction next step.
+- H081: A practical question about [category]: — Follow through: show a real demonstration.
+- H082: A practical question about [category]: — Follow through: explain a verified cost or time requirement.
+- H083: A practical question about [category]: — Follow through: address a specific objection.
+- H084: A practical question about [category]: — Follow through: show a realistic use case.
+- H085: A practical question about [category]: — Follow through: teach one actionable step.
+- H086: A practical question about [category]: — Follow through: compare two fair alternatives.
+- H087: A practical question about [category]: — Follow through: explain a relevant limitation.
+- H088: A practical question about [category]: — Follow through: show evidence with context.
+- H089: A practical question about [category]: — Follow through: use a simple visual metaphor.
+- H090: A practical question about [category]: — Follow through: invite a low-friction next step.
+- H091: The difference between [option A] and [option B]: — Follow through: show a real demonstration.
+- H092: The difference between [option A] and [option B]: — Follow through: explain a verified cost or time requirement.
+- H093: The difference between [option A] and [option B]: — Follow through: address a specific objection.
+- H094: The difference between [option A] and [option B]: — Follow through: show a realistic use case.
+- H095: The difference between [option A] and [option B]: — Follow through: teach one actionable step.
+- H096: The difference between [option A] and [option B]: — Follow through: compare two fair alternatives.
+- H097: The difference between [option A] and [option B]: — Follow through: explain a relevant limitation.
+- H098: The difference between [option A] and [option B]: — Follow through: show evidence with context.
+- H099: The difference between [option A] and [option B]: — Follow through: use a simple visual metaphor.
+- H100: The difference between [option A] and [option B]: — Follow through: invite a low-friction next step.
+- H101: One thing I would check before [decision]: — Follow through: show a real demonstration.
+- H102: One thing I would check before [decision]: — Follow through: explain a verified cost or time requirement.
+- H103: One thing I would check before [decision]: — Follow through: address a specific objection.
+- H104: One thing I would check before [decision]: — Follow through: show a realistic use case.
+- H105: One thing I would check before [decision]: — Follow through: teach one actionable step.
+- H106: One thing I would check before [decision]: — Follow through: compare two fair alternatives.
+- H107: One thing I would check before [decision]: — Follow through: explain a relevant limitation.
+- H108: One thing I would check before [decision]: — Follow through: show evidence with context.
+- H109: One thing I would check before [decision]: — Follow through: use a simple visual metaphor.
+- H110: One thing I would check before [decision]: — Follow through: invite a low-friction next step.
+- H111: Can you complete [task] without [avoidable step]? — Follow through: show a real demonstration.
+- H112: Can you complete [task] without [avoidable step]? — Follow through: explain a verified cost or time requirement.
+- H113: Can you complete [task] without [avoidable step]? — Follow through: address a specific objection.
+- H114: Can you complete [task] without [avoidable step]? — Follow through: show a realistic use case.
+- H115: Can you complete [task] without [avoidable step]? — Follow through: teach one actionable step.
+- H116: Can you complete [task] without [avoidable step]? — Follow through: compare two fair alternatives.
+- H117: Can you complete [task] without [avoidable step]? — Follow through: explain a relevant limitation.
+- H118: Can you complete [task] without [avoidable step]? — Follow through: show evidence with context.
+- H119: Can you complete [task] without [avoidable step]? — Follow through: use a simple visual metaphor.
+- H120: Can you complete [task] without [avoidable step]? — Follow through: invite a low-friction next step.
+- H121: Here is how [feature] works in practice. — Follow through: show a real demonstration.
+- H122: Here is how [feature] works in practice. — Follow through: explain a verified cost or time requirement.
+- H123: Here is how [feature] works in practice. — Follow through: address a specific objection.
+- H124: Here is how [feature] works in practice. — Follow through: show a realistic use case.
+- H125: Here is how [feature] works in practice. — Follow through: teach one actionable step.
+- H126: Here is how [feature] works in practice. — Follow through: compare two fair alternatives.
+- H127: Here is how [feature] works in practice. — Follow through: explain a relevant limitation.
+- H128: Here is how [feature] works in practice. — Follow through: show evidence with context.
+- H129: Here is how [feature] works in practice. — Follow through: use a simple visual metaphor.
+- H130: Here is how [feature] works in practice. — Follow through: invite a low-friction next step.
+- H131: A common mistake when [task]: — Follow through: show a real demonstration.
+- H132: A common mistake when [task]: — Follow through: explain a verified cost or time requirement.
+- H133: A common mistake when [task]: — Follow through: address a specific objection.
+- H134: A common mistake when [task]: — Follow through: show a realistic use case.
+- H135: A common mistake when [task]: — Follow through: teach one actionable step.
+- H136: A common mistake when [task]: — Follow through: compare two fair alternatives.
+- H137: A common mistake when [task]: — Follow through: explain a relevant limitation.
+- H138: A common mistake when [task]: — Follow through: show evidence with context.
+- H139: A common mistake when [task]: — Follow through: use a simple visual metaphor.
+- H140: A common mistake when [task]: — Follow through: invite a low-friction next step.
+- H141: For anyone comparing [category] options: — Follow through: show a real demonstration.
+- H142: For anyone comparing [category] options: — Follow through: explain a verified cost or time requirement.
+- H143: For anyone comparing [category] options: — Follow through: address a specific objection.
+- H144: For anyone comparing [category] options: — Follow through: show a realistic use case.
+- H145: For anyone comparing [category] options: — Follow through: teach one actionable step.
+- H146: For anyone comparing [category] options: — Follow through: compare two fair alternatives.
+- H147: For anyone comparing [category] options: — Follow through: explain a relevant limitation.
+- H148: For anyone comparing [category] options: — Follow through: show evidence with context.
+- H149: For anyone comparing [category] options: — Follow through: use a simple visual metaphor.
+- H150: For anyone comparing [category] options: — Follow through: invite a low-friction next step.
+- H151: This is what [process] looks like from the inside. — Follow through: show a real demonstration.
+- H152: This is what [process] looks like from the inside. — Follow through: explain a verified cost or time requirement.
+- H153: This is what [process] looks like from the inside. — Follow through: address a specific objection.
+- H154: This is what [process] looks like from the inside. — Follow through: show a realistic use case.
+- H155: This is what [process] looks like from the inside. — Follow through: teach one actionable step.
+- H156: This is what [process] looks like from the inside. — Follow through: compare two fair alternatives.
+- H157: This is what [process] looks like from the inside. — Follow through: explain a relevant limitation.
+- H158: This is what [process] looks like from the inside. — Follow through: show evidence with context.
+- H159: This is what [process] looks like from the inside. — Follow through: use a simple visual metaphor.
+- H160: This is what [process] looks like from the inside. — Follow through: invite a low-friction next step.
+- H161: What if [task] took fewer steps? — Follow through: show a real demonstration.
+- H162: What if [task] took fewer steps? — Follow through: explain a verified cost or time requirement.
+- H163: What if [task] took fewer steps? — Follow through: address a specific objection.
+- H164: What if [task] took fewer steps? — Follow through: show a realistic use case.
+- H165: What if [task] took fewer steps? — Follow through: teach one actionable step.
+- H166: What if [task] took fewer steps? — Follow through: compare two fair alternatives.
+- H167: What if [task] took fewer steps? — Follow through: explain a relevant limitation.
+- H168: What if [task] took fewer steps? — Follow through: show evidence with context.
+- H169: What if [task] took fewer steps? — Follow through: use a simple visual metaphor.
+- H170: What if [task] took fewer steps? — Follow through: invite a low-friction next step.
+- H171: Let us test [specific claim] under real conditions. — Follow through: show a real demonstration.
+- H172: Let us test [specific claim] under real conditions. — Follow through: explain a verified cost or time requirement.
+- H173: Let us test [specific claim] under real conditions. — Follow through: address a specific objection.
+- H174: Let us test [specific claim] under real conditions. — Follow through: show a realistic use case.
+- H175: Let us test [specific claim] under real conditions. — Follow through: teach one actionable step.
+- H176: Let us test [specific claim] under real conditions. — Follow through: compare two fair alternatives.
+- H177: Let us test [specific claim] under real conditions. — Follow through: explain a relevant limitation.
+- H178: Let us test [specific claim] under real conditions. — Follow through: show evidence with context.
+- H179: Let us test [specific claim] under real conditions. — Follow through: use a simple visual metaphor.
+- H180: Let us test [specific claim] under real conditions. — Follow through: invite a low-friction next step.
+- H181: Three things to know about [offer]: — Follow through: show a real demonstration.
+- H182: Three things to know about [offer]: — Follow through: explain a verified cost or time requirement.
+- H183: Three things to know about [offer]: — Follow through: address a specific objection.
+- H184: Three things to know about [offer]: — Follow through: show a realistic use case.
+- H185: Three things to know about [offer]: — Follow through: teach one actionable step.
+- H186: Three things to know about [offer]: — Follow through: compare two fair alternatives.
+- H187: Three things to know about [offer]: — Follow through: explain a relevant limitation.
+- H188: Three things to know about [offer]: — Follow through: show evidence with context.
+- H189: Three things to know about [offer]: — Follow through: use a simple visual metaphor.
+- H190: Three things to know about [offer]: — Follow through: invite a low-friction next step.
+- H191: Start with this if you are new to [task]. — Follow through: show a real demonstration.
+- H192: Start with this if you are new to [task]. — Follow through: explain a verified cost or time requirement.
+- H193: Start with this if you are new to [task]. — Follow through: address a specific objection.
+- H194: Start with this if you are new to [task]. — Follow through: show a realistic use case.
+- H195: Start with this if you are new to [task]. — Follow through: teach one actionable step.
+- H196: Start with this if you are new to [task]. — Follow through: compare two fair alternatives.
+- H197: Start with this if you are new to [task]. — Follow through: explain a relevant limitation.
+- H198: Start with this if you are new to [task]. — Follow through: show evidence with context.
+- H199: Start with this if you are new to [task]. — Follow through: use a simple visual metaphor.
+- H200: Start with this if you are new to [task]. — Follow through: invite a low-friction next step.

@@ -9,7 +9,7 @@ Turn a brief, landing page or winning ad into differentiated creative concepts, 
 ## Quick start
 
 1. Download the standalone skill ZIP from the repository release (if published), or download the repository and zip only the `happyfying-creative-intelligence/` subfolder, preserving its name and structure.
-2. Import into a host supporting Agent Skills, or follow [the installation guide](GUIDE.md) for ChatGPT Projects and custom GPTs.
+2. Import into a host supporting Agent Skills, or follow [the installation guide](GUIDE.md) for Claude, ChatGPT Projects and custom GPTs.
 3. Try: “IDEATE: Generate 10 distinct concepts for a scheduling app for independent salons. Objective: qualified demo bookings. Use 4:5 static ads. The demo is free; do not invent product features.”
 
 ## What's included
@@ -22,7 +22,7 @@ Turn a brief, landing page or winning ad into differentiated creative concepts, 
 
 ## Design philosophy
 
-Inspired by the general discipline of structured creative ideation, direct response and evidence-led experimentation. This is an independent project, not an official Deck of Brilliance product or reproduction of its proprietary toolkit. All framework descriptions and examples here were independently written for this package; common advertising techniques are not claimed as exclusive inventions. No private client data is included.
+Inspired by the general discipline of structured creative ideation, direct response and evidence-led experimentation. This is an independent project designed by Happyfying Solutions founded by Prasad Karwa. All framework descriptions and examples here were independently written for this package; common advertising techniques are not claimed as exclusive inventions.
 
 ## Contributions
 
